@@ -133,7 +133,7 @@ Vista rápida del inventario autorizado. Los roles detallados y limitaciones se 
 |---|---|---|---|
 | [H-60 Series](#h60) | Black Hawk / Seahawk family | Transporte / Utilidad / Especiales | [Hatchet H-60 Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1745501605) |
 | [AH-1Z](#ah1z) | Viper | Ataque / CAS / Escolta | [AH-1Z Viper](https://steamcommunity.com/sharedfiles/filedetails/?id=3546703780) |
-| [AH-64D](#ah64d) | Apache Longbow | Ataque / CAS / Escolta | [AH-64D Official Project](https://steamcommunity.com/sharedfiles/filedetails/?id=3546703780) |
+| [AH-64D](#ah64d) | Apache Longbow | Ataque / CAS / Escolta | [AH-64D Official Project](https://steamcommunity.com/sharedfiles/filedetails/?id=1351428303) |
 | [AH-6M](#ah6m) | Little Bird | Ataque ligero / CAS | [RHSUSAF](https://steamcommunity.com/workshop/filedetails/?id=843577117) |
 | [MH-6M](#mh6m) | Little Bird | Inserción / Operaciones especiales | [RHSUSAF](https://steamcommunity.com/workshop/filedetails/?id=843577117) |
 | [CH-53E](#ch53e) | Super Stallion | Transporte muy pesado / Anfibio | [RHSUSAF](https://steamcommunity.com/workshop/filedetails/?id=843577117) |
