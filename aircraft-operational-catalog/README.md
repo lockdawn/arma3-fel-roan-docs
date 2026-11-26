@@ -80,6 +80,7 @@ Por lo tanto, las cifras de alcance, techo, velocidad y carga deben usarse para 
 - [8. Ala rotativa — BLUFOR](#ala-rotativa-blufor)
   - [H-60 Series](#h60)
   - [AH-1Z Viper](#ah1z)
+  - [AH-64D Apache Longbow](#ah64d)
   - [AH-6M Little Bird](#ah6m)
   - [MH-6M Little Bird](#mh6m)
   - [CH-53E Super Stallion](#ch53e)
@@ -132,6 +133,7 @@ Vista rápida del inventario autorizado. Los roles detallados y limitaciones se 
 |---|---|---|---|
 | [H-60 Series](#h60) | Black Hawk / Seahawk family | Transporte / Utilidad / Especiales | [Hatchet H-60 Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1745501605) |
 | [AH-1Z](#ah1z) | Viper | Ataque / CAS / Escolta | [AH-1Z Viper](https://steamcommunity.com/sharedfiles/filedetails/?id=3546703780) |
+| [AH-64D](#ah64d) | Apache Longbow | Ataque / CAS / Escolta | [AH-64D Official Project](https://steamcommunity.com/sharedfiles/filedetails/?id=3546703780) |
 | [AH-6M](#ah6m) | Little Bird | Ataque ligero / CAS | [RHSUSAF](https://steamcommunity.com/workshop/filedetails/?id=843577117) |
 | [MH-6M](#mh6m) | Little Bird | Inserción / Operaciones especiales | [RHSUSAF](https://steamcommunity.com/workshop/filedetails/?id=843577117) |
 | [CH-53E](#ch53e) | Super Stallion | Transporte muy pesado / Anfibio | [RHSUSAF](https://steamcommunity.com/workshop/filedetails/?id=843577117) |
@@ -200,7 +202,7 @@ La matriz resume para qué misiones resulta apropiada cada plataforma. No sustit
 | Sling load pesado | MH-47G, CH-53E |
 | Strike de largo alcance | F-35C, F/A-18E, Su-34M, Su-35 |
 | Operación Nimitz | F/A-18E, F-35C |
-| Operación LHA | F-35B, AH-1Z, H-60, CH-53E |
+| Operación LHA | AH-1Z, AH-64D, F-35B, AH-1Z, H-60, CH-53E |
 
 [↑ Volver al índice](#indice)
 
