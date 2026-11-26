@@ -177,6 +177,7 @@ La matriz resume para qué misiones resulta apropiada cada plataforma. No sustit
 | Su-35 | ✅ | ⚠️ | ✅ | ✅ | ❌ | ❌ | ❌ | ⚠️ | ❌ |
 | H-60 Series | ❌ | ⚠️ | ⚠️ | ⚠️ | ✅ | ✅ | ✅ | ❌ | ✅ |
 | AH-1Z | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ (LHA) |
+| AH-64D | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ (LHA) |
 | AH-6M | ❌ | ✅ | ⚠️ | ⚠️ | ❌ | ❌ | ⚠️ | ❌ | ⚠️ |
 | MH-6M | ❌ | ❌ | ❌ | ❌ | ⚠️ | ❌ | ✅ | ❌ | ⚠️ |
 | CH-53E | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ (LHA) |
@@ -192,7 +193,7 @@ La matriz resume para qué misiones resulta apropiada cada plataforma. No sustit
 |---|---|
 | CAP / superioridad aérea | F/A-18E, F-35C, F-35B, Su-35, MiG-29SM |
 | CAS ala fija | A-10C, F/A-18E, F-35B/C, Su-34M |
-| CAS helicóptero | AH-1Z, AH-6M, Mi-24V, Mi-28N, Ka-52 |
+| CAS helicóptero | AH-1Z, AH-64D, AH-6M, Mi-24V, Mi-28N, Ka-52 |
 | Transporte ligero SOF | MH-6M, H-60 |
 | Transporte medio | H-60, Mi-8MT |
 | Transporte pesado | MH-47G, CH-53E |
@@ -214,6 +215,7 @@ Resumen centralizado de addons principales y sus dependencias conocidas de Steam
 |---|---|---|---|
 | A-10C Thunderbolt | A-10C | Lala Peral - Vehicle Interaction System | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2848059590) |
 | AH-1Z Viper | AH-1Z | Lala Peral - Vehicle Interaction System | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3546703780) |
+| AH-64D Official Project | AH-64D | Hatchet Interaction Framework; ACE3; CBA_A3 (transitiva) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1351428303) |
 | Airfield Logistics | Soporte de aeródromo/cubierta | Sin dependencia obligatoria adicional declarada en Workshop | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3048131698) |
 | C-130 E/H/J Hercules Series | C-130 E/H/J/J-30 | FIR AWS | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3122396633) |
 | F/A-18E/F Super Hornet 2020 | F/A-18E | Sin dependencia obligatoria adicional declarada en Workshop | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2131302796) |
@@ -1506,6 +1508,213 @@ Sistema electro-óptico/FLIR y designador láser en la plataforma real. El mod a
 - Plataforma de ataque/escorta recomendada para el grupo anfibio ROAN.
 - Combina especialmente bien con F-35B + [LHA](#lha) en misiones expedicionarias.
 - Se recomienda vuelo NOE/terrain masking cuando el entorno lo permita.
+
+[↑ Volver a Ala rotativa — BLUFOR](#ala-rotativa-blufor)  
+[↑ Volver al índice](#indice)
+
+---
+
+<a id="ah64d"></a>
+## AH-64D Apache Longbow
+
+### Imagen
+
+_Pendiente._
+
+### Información general
+
+Helicóptero de ataque pesado bimotor y biplaza en configuración tándem, diseñado principalmente para la destrucción de blindados, apoyo aéreo cercano, reconocimiento armado y escolta. La variante **AH-64D Longbow** incorpora una arquitectura digital avanzada y, según configuración, el radar de control de tiro **AN/APG-78 Longbow** montado sobre el rotor principal.
+
+El **AH-64D Official Project** busca reproducir la aeronave con un nivel de fidelidad elevado dentro de las limitaciones de Arma 3, incluyendo cabina interactiva, procedimientos de arranque, sistemas eléctricos e hidráulicos, modelo de vuelo avanzado, sensores, navegación, gestión de armamento y coordinación entre piloto y CPG.
+
+### Base de los datos técnicos
+
+Las prestaciones se basan principalmente en referencias del **U.S. Army para el AH-64D**. Los sistemas, sensores, armamento disponible y procedimientos se basan en la implementación del **AH-64D Official Project v3.0**.
+
+El addon utiliza **HeliSim** para simular el rotor, motores, transmisión, sistemas eléctricos, hidráulicos y combustible, por lo que el comportamiento de la aeronave puede variar considerablemente según peso, temperatura, altitud, daños y configuración.
+
+### Roles ROAN
+
+- CAS — Close Air Support
+- Ataque antiblindaje
+- Ataque de precisión
+- Reconocimiento armado
+- Escolta de helicópteros de transporte
+- Seguridad y protección de fuerzas terrestres
+- Ataque profundo contra objetivos tácticos
+- Operaciones nocturnas y en condiciones de visibilidad reducida
+
+### Características técnicas
+
+| Característica | Valor |
+|---|---|
+| Velocidad máxima de misión AH-64D | ≈ 145 kt / 269 km/h |
+| Velocidad de crucero de referencia | ≈ 110–120 kt / 204–222 km/h |
+| Radio / alcance de combate de referencia | ≈ 260 NM / 482 km |
+| Autonomía de combate | ≈ 2.5 h |
+| Peso máximo bruto AH-64D | ≈ 20,260 lb / 9,190 kg |
+| Armamento máximo de referencia | 16 Hellfire / 76 cohetes de 70 mm / 1,200 proyectiles de 30 mm |
+| Motores | 2 × turboeje |
+| Configuración | Biplaza en tándem |
+
+### Tripulación y pasajeros
+
+| Configuración | Cantidad / criterio |
+|---|---|
+| Tripulación mínima | 2 (piloto y artillero/operador) |
+| Tripulación recomendada | 2 (piloto y artillero/operador) |
+| Tripulación máxima | 2 (piloto y artillero/operador) |
+| Pasajeros | 0 |
+
+El **piloto** ocupa la cabina posterior y mantiene como responsabilidad principal el vuelo, navegación, seguridad de la aeronave y posicionamiento táctico.
+
+El **CPG — Co-Pilot/Gunner** ocupa la cabina delantera y concentra principalmente la adquisición, identificación y seguimiento de blancos, empleo de TADS/FCR, designación láser y utilización del armamento. Ambos puestos pueden asumir determinadas funciones del otro cuando sea necesario.
+
+### Capacidad de carga
+
+No posee capacidad de transporte de tropas ni está destinado a tareas logísticas o sling load.
+
+Su carga útil está dedicada principalmente a combustible, sensores y armamento distribuido entre las cuatro estaciones de las alas laterales. La configuración debe adaptarse al objetivo de la misión y no utilizarse automáticamente la carga máxima disponible.
+
+### Armamento
+
+El **AH-64D Official Project** reproduce los tres sistemas principales de armamento del Apache:
+
+- **M230 Chain Gun de 30 mm**, con hasta aproximadamente 1,200 proyectiles.
+- **Hydra 70 de 2.75 pulgadas**, transportados en pods de cohetes.
+- **AGM-114 Hellfire**, con diferentes variantes y sistemas de guiado.
+
+Entre los Hellfire implementados por el mod se encuentran:
+
+- **AGM-114K** — guiado láser, antiblindaje.
+- **AGM-114K2A** — guiado láser, antiblindaje con mayor efecto contra personal y blancos ligeros.
+- **AGM-114N** — guiado láser, optimizado para estructuras y fortificaciones.
+- **AGM-114FA** — variante de guiado láser.
+- **AGM-114L Longbow Hellfire** — guiado por radar, capacidad fire-and-forget.
+
+Los Hellfire pueden emplearse mediante adquisición autónoma, designación láser propia, designación remota o, en el caso del AGM-114L, mediante datos proporcionados por el FCR/TADS.
+
+### Sensores y sistemas
+
+El addon reproduce una parte considerable de los sistemas de misión del AH-64D, entre ellos:
+
+- **TADS — Target Acquisition and Designation Sight**
+- **PNVS — Pilot Night Vision Sensor**
+- **AN/APG-78 Longbow FCR — Fire Control Radar**, cuando la configuración de la aeronave lo equipa
+- **IHADSS — Integrated Helmet and Display Sight System**
+- **HDU — Helmet Display Unit**
+- **LRFD — Laser Rangefinder/Designator**
+- **Laser Spot Tracker**
+- **MPD — Multi-Purpose Displays**
+- **TSD — Tactical Situation Display**
+- Sistemas de navegación y almacenamiento de puntos/rutas
+- Sistemas de advertencia y autoprotección **ASE**
+- Chaff y flares
+- Gestión digital de armamento
+- Mission planner y Data Transfer Cartridge (DTC)
+
+El FCR dispone en el mod de diferentes modos de funcionamiento:
+
+- **GTM — Ground Targeting Mode:** blancos terrestres.
+- **ATM — Air Targeting Mode:** aeronaves y helicópteros.
+- **RMAP — Radar Map Mode:** representación del terreno y blancos terrestres.
+- **TPM — Terrain Profile Mode:** perfil del terreno y obstáculos para vuelo táctico.
+
+En la implementación actual, el FCR puede detectar objetivos aproximadamente entre **500 m y 8 km**. Los blancos terrestres estáticos se representan hasta aproximadamente **6 km**, mientras que blancos móviles y aeronaves pueden detectarse hasta aproximadamente **8 km**, dependiendo de las condiciones y geometría de detección.
+
+### Escenarios recomendados
+
+- CAS coordinado con JTAC o fuerzas terrestres
+- Ataque contra columnas blindadas
+- Destrucción de tanques, IFV/APC y vehículos
+- Reconocimiento armado
+- Escolta de H-60, MH-47G, CH-53E y otras plataformas de transporte
+- Protección de LZ
+- Ataques desde posiciones enmascaradas por terreno
+- Operaciones nocturnas
+- Ataques de precisión con Hellfire
+- Operaciones donde se requiera detectar y priorizar múltiples blancos mediante FCR
+
+### Escenarios no recomendados
+
+- Transporte de tropas o logística
+- Permanecer en hover prolongado con línea de vista directa hacia posiciones enemigas
+- Penetración frontal de una red SAM activa sin SEAD/DEAD
+- Operaciones sobre áreas con alta densidad de MANPADS/AAA sin reconocimiento previo
+- Empleo por una tripulación que no esté familiarizada con los sistemas del addon en operaciones oficiales
+
+### Fortalezas
+
+- Excelente capacidad antiblindaje
+- Gran precisión mediante AGM-114 Hellfire
+- Sensores avanzados para operación día/noche
+- Capacidad de detección y priorización de múltiples objetivos mediante FCR
+- Posibilidad de atacar desde posiciones parcialmente ocultas utilizando terreno
+- Excelente integración entre TADS, FCR, IHADSS y armamento
+- Capacidad fire-and-forget mediante AGM-114L
+- Elevada potencia de fuego con el M230 de 30 mm
+- Dos tripulantes permiten repartir navegación, vuelo, adquisición y empleo de armas
+- Addon de alta fidelidad adecuado para entrenamiento avanzado ROAN
+
+### Debilidades
+
+- Elevada carga de trabajo para una tripulación sin entrenamiento
+- No posee capacidad de transporte
+- Vulnerable a MANPADS y AAA cuando permanece expuesto
+- Vulnerable a SAM de medio/largo alcance
+- Menor velocidad y capacidad de supervivencia frente a cazas
+- El aprovechamiento completo de sus sistemas requiere coordinación constante entre piloto y CPG
+- Su complejidad de sistemas y procedimientos aumenta el tiempo requerido para instrucción y preparación de misión
+
+### Fuerte contra
+
+- Tanques
+- IFV y APC
+- Vehículos ligeros
+- Infantería
+- Posiciones fortificadas
+- Artillería y sistemas terrestres
+- Blancos de alto valor
+- Sistemas de defensa aérea de corto alcance cuando pueden ser atacados desde una posición segura
+
+### Débil contra
+
+- MANPADS
+- AAA
+- SAM de medio/largo alcance
+- Cazas
+- Emboscadas desde posiciones no detectadas durante vuelo bajo
+- Fuego concentrado durante hover o exposición prolongada
+
+### Limitaciones operativas
+
+- Para operaciones oficiales ROAN se recomienda emplear siempre una tripulación completa de **piloto + CPG**.
+- El radar Longbow debe considerarse disponible únicamente en configuraciones que tengan instalado el **FCR**.
+- El empleo del FCR no sustituye la identificación positiva del blanco cuando exista riesgo de fuerzas amigas o civiles.
+- Debe priorizarse el uso de **terrain masking**, exposición breve y ataques desde stand-off en lugar de hover prolongado sobre el objetivo.
+- El peso de combustible y armamento afecta directamente el rendimiento de la aeronave dentro de HeliSim.
+- Temperatura, altitud de presión y daños pueden modificar significativamente las prestaciones.
+- Las capacidades reales del Apache no deben asumirse automáticamente como presentes si no están implementadas por el addon.
+- Todos los clientes y el servidor deben utilizar versiones compatibles del AH-64D y sus dependencias.
+
+### MOD
+
+[AH-64D Official Project](https://steamcommunity.com/sharedfiles/filedetails/?id=1351428303)
+
+### Dependencias
+
+- [CBA_A3](https://steamcommunity.com/workshop/filedetails/?id=450814997)
+- [ACE3](https://steamcommunity.com/workshop/filedetails/?id=463939057)
+- [Hatchet Interaction Framework - Stable Version](https://steamcommunity.com/workshop/filedetails/?id=2941986336)
+- [HeliSim Core / BradMick's HeliSim](https://steamcommunity.com/sharedfiles/filedetails/?id=3806917476)
+
+### Observaciones ROAN
+
+- El AH-64D debe considerarse una **plataforma de ataque pesada y avanzada**, orientada principalmente a CAS, reconocimiento armado y destrucción de blindados.
+- Por el nivel de fidelidad del addon, ROAN debe establecer instrucción específica antes de autorizar su empleo habitual en operaciones oficiales.
+- El entrenamiento debe incluir como mínimo arranque y apagado, manejo de MPD, IHADSS, TADS/PNVS, FCR, empleo del M230, cohetes Hydra 70, Hellfire láser/RF y coordinación piloto–CPG.
+- El piloto debe priorizar vuelo, navegación, posicionamiento, enmascaramiento y supervivencia de la aeronave; el CPG debe concentrarse en sensores, identificación, designación y empleo del armamento.
+- Su incorporación complementa al **AH-1Z** y **AH-6M**, ofreciendo una plataforma con mayor capacidad de sensores, adquisición de blancos y combate antiblindaje, pero también con una curva de aprendizaje considerablemente mayor.
 
 [↑ Volver a Ala rotativa — BLUFOR](#ala-rotativa-blufor)  
 [↑ Volver al índice](#indice)
