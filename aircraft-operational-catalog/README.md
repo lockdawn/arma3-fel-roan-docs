@@ -1527,7 +1527,7 @@ Sistema electro-óptico/FLIR y designador láser en la plataforma real. El mod a
 
 Helicóptero de ataque pesado bimotor y biplaza en configuración tándem, diseñado principalmente para la destrucción de blindados, apoyo aéreo cercano, reconocimiento armado y escolta. La variante **AH-64D Longbow** incorpora una arquitectura digital avanzada y, según configuración, el radar de control de tiro **AN/APG-78 Longbow** montado sobre el rotor principal.
 
-El **AH-64D Official Project** busca reproducir la aeronave con un nivel de fidelidad elevado dentro de las limitaciones de Arma 3, incluyendo cabina interactiva, procedimientos de arranque, sistemas eléctricos e hidráulicos, modelo de vuelo avanzado, sensores, navegación, gestión de armamento y coordinación entre piloto y CPG.
+El **AH-64D Official Project** busca reproducir la aeronave con un nivel de fidelidad elevado dentro de las limitaciones de Arma 3, incluyendo cabina interactiva, procedimientos de arranque, sistemas eléctricos e hidráulicos, modelo de vuelo avanzado, sensores, navegación, gestión de armamento y coordinación entre piloto y CPG (Co-Pilot/Gunner).
 
 ### Base de los datos técnicos
 
@@ -1665,7 +1665,7 @@ En la implementación actual, el FCR puede detectar objetivos aproximadamente en
 - Vulnerable a MANPADS y AAA cuando permanece expuesto
 - Vulnerable a SAM de medio/largo alcance
 - Menor velocidad y capacidad de supervivencia frente a cazas
-- El aprovechamiento completo de sus sistemas requiere coordinación constante entre piloto y CPG
+- El aprovechamiento completo de sus sistemas requiere coordinación constante entre piloto y CPG (Co-Pilot/Gunner)
 - Su complejidad de sistemas y procedimientos aumenta el tiempo requerido para instrucción y preparación de misión
 
 ### Fuerte contra
