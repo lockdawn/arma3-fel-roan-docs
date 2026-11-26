@@ -1521,7 +1521,7 @@ Sistema electro-óptico/FLIR y designador láser en la plataforma real. El mod a
 
 ### Imagen
 
-_Pendiente._
+<img width="1672" height="941" alt="Apache Longbow en pista despejada" src="https://github.com/user-attachments/assets/f85d6114-b537-4fac-bdf7-160bba62e322" />
 
 ### Información general
 
